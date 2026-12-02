@@ -4,8 +4,8 @@ My public software revolves around terminal developer tools and experiments. I w
 
 ## 🔭 What I’m working on
 
-- **Terminal productivity tool:** I made **[dirvi](https://github.com/MAA-98/dirvi)**, a terminal tool for doing things on file directories.
-- **Professional work:** I am the founder of **[LLM Dock](https://www.llm-dock.com)**, providing AI tools for UK businesses.
+- **Terminal productivity tool:** I made **[treevim](https://github.com/MAA-98/treevim)**, a terminal tool for doing things on file directories and other tree structures.
+- **Professional work:** I am the founder of **[LLM Dock](https://www.llm-dock.com)**, providing software and AI tools for UK businesses.
 
 ## ➕ Other featured projects
 
